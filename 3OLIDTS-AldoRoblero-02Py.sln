@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "3OLIDTS-AldoRoblero-02Py", "3OLIDTS-AldoRoblero-02Py\3OLIDTS-AldoRoblero-02Py.pyproj", "{35555FE1-BE32-41F1-A143-DDF381A58492}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35555FE1-BE32-41F1-A143-DDF381A58492}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35555FE1-BE32-41F1-A143-DDF381A58492}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D50ACCD-C38D-4CB8-957D-A89F90089E98}
+	EndGlobalSection
+EndGlobal
